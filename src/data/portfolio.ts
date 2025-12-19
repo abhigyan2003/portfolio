@@ -1,7 +1,7 @@
 export const portfolioData = {
     personal: {
         name: "Abhigyan Borah",
-        role: "AI Researcher & Agentic AI Engineer",
+        role: "Abhigyan Borah",
         email: "abhigyanborah3@gmail.com",
         location: "Sivasagar, Assam, India",
         phone: "+91-8822115482",

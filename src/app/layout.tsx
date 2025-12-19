@@ -9,8 +9,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains-mono" });
 
 export const metadata: Metadata = {
-    title: "Abhigyan Borah | AI Researcher & Agentic AI Engineer",
-    description: "Portfolio of Abhigyan Borah - AI Researcher, MLOps Engineer, and Full Stack Developer.",
+    title: "Abhigyan Borah",
+    description: "Portfolio of Abhigyan Borah",
 };
 
 export default function RootLayout({

@@ -24,4 +24,5 @@ Follow these steps in your terminal (PowerShell) inside the `portfolio` folder:
 
 4.  **Wait for Build**:
     -   Vercel will upload and build your site.
-    -   Once done, it will give you a **Production** (or Preview) URL.
+    -   **For Production (`--prod`)**: Look for the **Aliased** URL in the output (e.g., `https://portfolio-....vercel.app`). This is your public, shareable link.
+    -   **For Preview**: The output will show a generic Preview URL (requires login).
