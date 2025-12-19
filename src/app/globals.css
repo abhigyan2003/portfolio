@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 241, 241, 241;
+  --background-start-rgb: 5, 5, 5;
+  --background-end-rgb: 10, 10, 10;
+  --background: #050505;
+  --foreground: #F1F1F1;
+}
+
+html {
+  background-color: transparent;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: transparent;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10;
+  }
+}
