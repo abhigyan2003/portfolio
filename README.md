@@ -1,4 +1,4 @@
-# Future Portfolio
+#  Portfolio
 
 A futuristic, cinematic portfolio website built with Next.js, Tailwind CSS, Framer Motion, and React Three Fiber.
 
