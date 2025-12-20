@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google"; // Corrected font name
 import "./globals.css";
 import ScrollBackground from "@/components/common/ScrollBackground";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 // Using 'JetBrains Mono' correctly if available in next/font/google, or fallback to 'Courier New' if uncertain, 
@@ -23,6 +24,7 @@ export default function RootLayout({
             <body className={`${inter.variable} ${jetbrainsMono.variable} font-sans bg-transparent text-white antialiased`}>
                 <ScrollBackground />
                 {children}
+                <Analytics />
             </body>
         </html>
     );
