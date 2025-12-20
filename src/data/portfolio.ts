@@ -69,7 +69,7 @@ export const portfolioData = {
     ],
     projects: [
         {
-            title: "AgriYield Predictor - AI Powered Agriculture Insights",
+            title: "AgriYield Predictor",
             tech: ["Machine Learning", "Time-Series", "Web App"],
             description: "End-to-End ML + Time-Series Forecasting web app for crop yield prediction.",
             github: "https://github.com/abhigyan2003/Infosys-Springboard",

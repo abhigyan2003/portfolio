@@ -35,7 +35,7 @@ export default function Navbar() {
                         <Aperture size={20} className="text-white group-hover:text-sheen-gold transition-colors" />
                     </div>
                     <span className="text-lg font-bold font-mono tracking-tighter text-white">
-                        ABHIGYAN<span className="text-action-red">.</span>BORAH
+                        ABHIGYAN STUDIOS
                     </span>
                 </Link>
 

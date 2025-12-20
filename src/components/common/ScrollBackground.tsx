@@ -12,13 +12,13 @@ export default function ScrollBackground() {
     // End: Midnight Blue (#020617) - very subtle deep blue
     const backgroundColor = useTransform(
         scrollYProgress,
-        [0, 0.5, 1], // Smoother transition point
-        ["#000000", "#111827", "#020617"]
+        [0, 0.6, 1], // Stay black for 60% of the page
+        ["#000000", "#000000", "#111827"]
     );
 
     return (
         <motion.div
-            className="fixed inset-0 -z-50 pointer-events-none"
+            className="fixed inset-0 -z-50 pointer-events-none bg-black"
             style={{
                 backgroundColor,
             }}

@@ -56,7 +56,7 @@ export default function Hero() {
 
 
                     <p className="text-sheen-gold uppercase tracking-[0.2em] text-sm md:text-base font-semibold mb-6">
-                        The Portfolio of
+                        Portfolio
                     </p>
 
                     <h1 className="text-5xl md:text-8xl font-bold tracking-tighter text-poster-white mb-6 uppercase drop-shadow-2xl font-serif whitespace-nowrap">

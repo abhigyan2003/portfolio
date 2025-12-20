@@ -16,7 +16,7 @@ html {
 
 body {
   color: rgb(var(--foreground-rgb));
-  background-color: transparent;
+  background-color: #000000;
   min-height: 100vh;
 }
 

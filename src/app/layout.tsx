@@ -11,7 +11,7 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jet
 
 export const metadata: Metadata = {
     title: "Abhigyan Borah",
-    description: "Portfolio of Abhigyan Borah",
+    description: "Portfolio",
 };
 
 export default function RootLayout({
